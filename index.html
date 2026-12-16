@@ -43,7 +43,7 @@ html.intro body{overflow:hidden}
 #lcd{position:absolute;inset:0;width:100%;height:100%}
 #glass{position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,#fff0 38%,#ffffff24 38.2%,#ffffff0a 56%,#fff0 56.2%);transition:opacity .5s}
 #read{position:absolute;color:transparent;padding:0;min-height:0;border-radius:0}
-#ice{position:absolute;inset:0;overflow:hidden}
+#ice{position:absolute;inset:0;overflow:hidden;background:radial-gradient(min(85vw,60vh) min(120vw,64vh) at 50% 42%,#051a2f,#020a14 55%,#000)}
 #cube{--s:min(146vw,103vh);position:absolute;left:50%;top:50%;width:var(--s);height:var(--s);margin:calc(var(--s)*-.5) 0 0 calc(var(--s)*-.5);will-change:transform}
 #cube img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
 #cube img.on{opacity:1}
@@ -51,7 +51,7 @@ html.intro body{overflow:hidden}
 #cube video.on{opacity:1}
 #ice.enter #cube{animation:enter 3s cubic-bezier(.2,.6,.2,1) both}
 #flash{position:absolute;inset:0;background:#e9f4ff;opacity:0;pointer-events:none}
-#flash.go1{animation:flash .5s ease-out}
+#flash.go1{animation:flash .32s ease-out}
 #smash{position:absolute;inset:0;width:100%;height:100%;padding:0;cursor:crosshair}
 #hint{position:absolute;inset:auto 0 max(8vh,52px);text-align:center;font:400 clamp(30px,5vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;pointer-events:none;text-shadow:0 2px 24px #000}
 #hint.new{animation:hint .5s cubic-bezier(.2,.9,.2,1)}
@@ -63,7 +63,7 @@ html.intro body{overflow:hidden}
 #slam .word{font-family:Anton,Impact,sans-serif;line-height:1.02;text-transform:uppercase;white-space:nowrap;text-align:center}
 .jolt{animation:jolt .34s linear}
 @keyframes enter{from{opacity:0;scale:1.12}to{opacity:1;scale:1}}
-@keyframes flash{from{opacity:.85}to{opacity:0}}
+@keyframes flash{from{opacity:.6}to{opacity:0}}
 @keyframes hint{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
 @keyframes slam{from{transform:scale(2.3);opacity:0}30%{opacity:1}to{transform:scale(1)}}
 @keyframes push{from{scale:1}to{scale:1.07}}
