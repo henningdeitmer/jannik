@@ -107,7 +107,7 @@ html.landed .say,html.landed #state{animation:rise .8s .45s cubic-bezier(.2,.8,.
 #ticket .stub span{font:400 clamp(44px,9vw,96px)/1 Anton,Impact,sans-serif;text-transform:uppercase;writing-mode:vertical-rl;rotate:180deg;white-space:nowrap}
 /* dates */
 #dates{position:relative;background:radial-gradient(90% 60% at 80% 18%,#123056,#0000),linear-gradient(var(--deep),var(--night) 60%);padding:0 clamp(16px,5vw,72px) clamp(72px,9vw,130px)}
-#ledge{position:relative;margin:0 calc(clamp(16px,5vw,72px)*-1);height:clamp(150px,21vw,330px);background:url(img/ledge.webp) 50% 0/auto 100% repeat-x;top:-2px}
+#ledge{position:relative;margin:0 calc(clamp(16px,5vw,72px)*-1);--h:clamp(150px,21vw,330px);height:var(--h);background:url(img/ledge.webp) 25% 0/auto 100% repeat-x;top:calc(var(--h)*-.17);z-index:2;-webkit-mask-image:linear-gradient(transparent 4%,#000 15%);mask-image:linear-gradient(transparent 4%,#000 15%)}
 .two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:center}
 .stack{display:grid;gap:22px;justify-items:start}
 .stack p{color:#d3e0ef}
